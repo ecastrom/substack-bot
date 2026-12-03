@@ -16,9 +16,9 @@ Nuestra última discusión comenzó con el efecto dotación y sus implicaciones 
 
 La discusión original giraba alrededor de las dificultades que introduce el efecto dotación para el análisis convencional de bienestar. Si la valoración que un individuo tiene de un bien depende de si lo posee o no, ¿qué valoración debemos utilizar para calcular las ganancias del intercambio? Más generalmente, si las preferencias dependen de la asignación inicial de los recursos, ¿con respecto a qué preferencias debemos evaluar una política pública?
 
-La preocupación de Stan es legítima y ha dado lugar a una extensa literatura en economía del comportamiento. No obstante, me parece importante distinguir entre reconocer las limitaciones de nuestras herramientas de análisis de bienestar y renunciar a ellas. El propio Jack Knetsch, uno de los pioneros de la investigación sobre el efecto dotación, ha dedicado buena parte de su trabajo a discutir cuáles son las medidas monetarias apropiadas de bienestar en presencia de preferencias dependientes del punto de referencia.
+La preocupación de Stan es legítima y ha dado lugar a una extensa literatura en economía del comportamiento (por ejemplo, Bernheim y Rangel, 2009). No obstante, me parece importante distinguir entre reconocer las limitaciones de nuestras herramientas de análisis de bienestar y renunciar a ellas. El propio Jack Knetsch, uno de los pioneros de la investigación sobre el efecto dotación, ha dedicado buena parte de su trabajo a discutir cuáles son las medidas monetarias apropiadas de bienestar en presencia de preferencias dependientes del punto de referencia.
 
-En algún momento de nuestra discusión mencioné que, como economistas experimentales, tenemos la posibilidad de inducir valoraciones en el laboratorio. Podemos construir un mercado en el que conocemos las ganancias monetarias potenciales del intercambio y estudiar cómo distintas instituciones afectan la capacidad de los agentes para materializarlas.
+En algún momento de nuestra discusión mencioné que, como economistas experimentales, tenemos la posibilidad de inducir valoraciones en el laboratorio, como propuso Vernon Smith (1976). Podemos construir un mercado en el que conocemos las ganancias monetarias potenciales del intercambio y estudiar cómo distintas instituciones afectan la capacidad de los agentes para materializarlas.
 
 Esto dio lugar a una objeción que encuentro mucho más interesante que nuestra discusión original sobre el bienestar. ¿Qué mérito tiene una teoría económica si necesitamos construir artificialmente las condiciones bajo las cuales esperamos que funcione? ¿No deberíamos desarrollar teorías capaces de explicar la realidad, en lugar de construir realidades en las que nuestras teorías funcionen?
 
@@ -50,7 +50,7 @@ Una vez que uno comprende el mecanismo, empieza a reconocer situaciones en las q
 
 Ahora bien, Stan tiene razón en algo importante: podemos escribir infinitas fábulas matemáticamente coherentes que no tengan ninguna relevancia para entender el comportamiento humano. La elegancia matemática no constituye evidencia empírica.
 
-Es aquí donde quizás me distancio del propio Rubinstein. Mi interés como economista experimental consiste precisamente en investigar si los mecanismos que aparecen en nuestras fábulas tienen un correlato en el comportamiento de las personas.
+Es aquí donde quizás mi perspectiva difiere un poco de la de Rubinstein. Mi interés como economista experimental consiste precisamente en investigar si los mecanismos que aparecen en nuestras fábulas tienen un correlato en el comportamiento de las personas.
 
 Una cosa es demostrar matemáticamente que un resultado se desprende de ciertos supuestos. Otra muy distinta es establecer que los seres humanos generan ese resultado cuando interactúan bajo determinadas condiciones. Y otra, todavía diferente, es establecer la importancia de ese mecanismo para explicar un fenómeno económico concreto.
 
@@ -70,7 +70,7 @@ Una teoría puede predecir correctamente un fenómeno por razones equivocadas. P
 
 Mi problema con una interpretación instrumentalista de Friedman es que su defensa de la abstracción puede terminar convirtiéndose en una excusa para trabajar con representaciones de forma reducida de mecanismos que no comprendemos.
 
-En últimas, es una manera bastante sofisticada de decir: no sé por qué funciona, pero funciona, así que lo uso.
+En últimas, esa interpretación es una manera bastante sofisticada de decir: no sé por qué funciona, pero funciona, así que lo uso.
 
 Para muchos propósitos prácticos, esto es perfectamente razonable. Lo que no tengo tan claro es que deba satisfacernos como científicos.
 
@@ -112,15 +112,15 @@ Buena parte del atractivo intelectual de la economía del comportamiento consist
 
 ¿Por qué debería importarnos, por ejemplo, si los individuos realmente descuentan el futuro de manera exponencial? Desde una interpretación estrictamente instrumentalista, lo relevante sería si las predicciones que obtenemos utilizando ese supuesto son suficientemente buenas.
 
-Sin embargo, los economistas del comportamiento hemos dedicado muchísimo esfuerzo a investigar precisamente esos supuestos. Y creo que hemos hecho bien.
+Sin embargo, los economistas del comportamiento han dedicado muchísimo esfuerzo a investigar precisamente esos supuestos. Y creo que han hecho bien.
 
-Queremos entender cómo toman decisiones las personas. No nos satisface necesariamente contar con una función matemática que reproduzca razonablemente bien sus elecciones si existen razones para pensar que el proceso mediante el cual llegan a esas elecciones es sustancialmente diferente.
+Quieren entender cómo toman decisiones las personas. No les satisface necesariamente contar con una función matemática que reproduzca razonablemente bien sus elecciones si existen razones para pensar que el proceso mediante el cual llegan a esas elecciones es sustancialmente diferente.
 
 Pero para investigar estos procesos también necesitamos construir abstracciones. La aversión a las pérdidas, el descuento hiperbólico y las preferencias sociales son representaciones extraordinariamente simplificadas de fenómenos psicológicos complejos.
 
 La economía del comportamiento no nos ha liberado de la necesidad de construir fábulas. Nos ha proporcionado nuevas fábulas y, en algunos casos, mejores razones empíricas para escribirlas.
 
-Lo que debemos evitar es enamorarnos de ellas de la misma manera en que acusamos a otros economistas de haberse enamorado de las suyas.
+Lo que debemos evitar es enamorarnos de ellas de la misma manera en que se acusa a otros economistas de haberse enamorado de las suyas.
 
 ## Entender los porqués
 
@@ -144,7 +144,7 @@ Mi manera de entender la investigación económica es relativamente sencilla. Co
 
 No hay un orden obligatorio en este proceso. Lo importante es que cada ejercicio contribuya a nuestra comprensión del fenómeno.
 
-El conocimiento científico aspira a entender el porqué de las cosas. Y para eso toca aislar, hacer supuestos, abstraer y someter los mecanismos a pruebas empíricas. La complejidad de la realidad no es un argumento en contra de la abstracción; es precisamente lo que la hace necesaria.
+Para mí, el conocimiento científico aspira a entender el porqué de las cosas. Y para eso toca aislar, hacer supuestos, abstraer y someter los mecanismos a pruebas empíricas. La complejidad de la realidad no es un argumento en contra de la abstracción; es precisamente lo que la hace necesaria.
 
 No creo que mi desacuerdo con Stan tenga que ver con la importancia que cada uno de nosotros le concede a la evidencia empírica. Sospecho que tiene más que ver con lo que esperamos aprender de ella.
 
