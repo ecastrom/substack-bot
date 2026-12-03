@@ -21,6 +21,7 @@ Human-readable log of work on the Substack essays project.
 11. Search-engine description (written by me on 2026-12-02) no longer mentions the Phillips curve: "Una teoría puede predecir bien por razones equivocadas. Sobre fábulas, instrumentalismo y por qué los economistas experimentales vamos al laboratorio." Checked on the public page.
 12. At Edgar's request, web and repo: deleted the paragraph "No estoy diciendo que… Estoy diciendo que…" (AI cliché). Checked on the public page.
 13. Approved by Edgar, web and repo: five more "not X but Y" / filler sentences rewritten or removed (Friedman reading; complexity and abstraction; "dificultades que debemos enfrentar"; behavioral economics and fables; "No hay un orden obligatorio…" deleted). Checked on the public page.
+14. Edgar's own seven tightening proposals (pasted by him), applied to web and repo (no new email): disagreement with Stan named in the lab section; fables section opens with Rubinstein directly (rhetorical question on fiction writers removed); Rubinstein paragraph tightened; Friedman 1953 introduced in one paragraph ("En parte, comparto su preocupación") leading straight into "Una teoría puede, sin embargo…"; Hausman and neural-network intros cut; behavioral section opens with "Me sorprende un poco tener este desacuerdo con Stan…"; "Por supuesto", "Pero son dificultades…" and "Mi manera de entender… es relativamente sencilla" removed. Post text checked against the repo file by hash (identical).
 
 ## Session 8 — 2026-11-22
 

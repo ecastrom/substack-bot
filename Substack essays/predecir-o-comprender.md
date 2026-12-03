@@ -22,9 +22,7 @@ En algún momento de nuestra discusión mencioné que, como economistas experime
 
 Esto dio lugar a una objeción que encuentro mucho más interesante que nuestra discusión original sobre el bienestar. ¿Qué mérito tiene una teoría económica si necesitamos construir artificialmente las condiciones bajo las cuales esperamos que funcione? ¿No deberíamos desarrollar teorías capaces de explicar la realidad, en lugar de construir realidades en las que nuestras teorías funcionen?
 
-Creo que aquí existe una diferencia importante en nuestra manera de entender el laboratorio.
-
-Cuando un economista experimental induce valoraciones, no está induciendo racionalidad. Yo puedo inducir una curva de demanda y una curva de oferta, pero no puedo inducir el precio de equilibrio. Puedo establecer los pagos de un dilema del prisionero, pero no puedo inducir la defección. De poder hacerlo, no tendría mucho sentido realizar el experimento.
+Creo que Stan y yo discrepamos sobre lo que significa inducir valoraciones en el laboratorio. Cuando un economista experimental induce valoraciones, no está induciendo racionalidad. Yo puedo inducir una curva de demanda y una curva de oferta, pero no puedo inducir el precio de equilibrio. Puedo establecer los pagos de un dilema del prisionero, pero no puedo inducir la defección. De poder hacerlo, no tendría mucho sentido realizar el experimento.
 
 Consideremos, por ejemplo, un experimento sobre controles de precios. Conozco las valoraciones monetarias de los compradores y los costos de los vendedores porque yo mismo los he establecido. Puedo calcular las ganancias potenciales del intercambio antes de que los participantes entren al laboratorio. Lo que no sé es cómo se comportarán una vez que introduzca el control de precios. Tampoco sé si el mercado alcanzará el equilibrio competitivo en ausencia de la regulación.
 
@@ -38,19 +36,17 @@ Voy al laboratorio porque quiero entenderla por partes.
 
 ## Las teorías económicas son fábulas
 
-En este punto de la discusión le comenté a Stan que, en mi opinión, las teorías económicas son fábulas. Entiendo que esta afirmación pueda resultar incómoda para un economista que concibe su disciplina como una ciencia fáctica. ¿No es precisamente nuestra pretensión de explicar fenómenos reales lo que nos distingue de un escritor de ficción?
+Durante nuestra discusión le dije a Stan que las teorías económicas son fábulas. La comparación se la debo a Ariel Rubinstein, quien la desarrolla en su maravilloso ensayo [Dilemmas of an Economic Theorist](https://arielrubinstein.tau.ac.il/papers/74.pdf), publicado en *Econometrica* en 2006, y posteriormente en su libro *Economic Fables*.
 
-La idea, por supuesto, no es mía. Se la debo a Ariel Rubinstein, quien la desarrolla en su maravilloso ensayo [Dilemmas of an Economic Theorist](https://arielrubinstein.tau.ac.il/papers/74.pdf), publicado en *Econometrica* en 2006, y posteriormente en su libro *Economic Fables*.
-
-Me gusta mucho la analogía de Rubinstein. Una fábula construye un mundo imaginario del cual esperamos extraer alguna enseñanza sobre el mundo en el que vivimos. Queremos que la historia sea coherente, que los personajes interactúen de una manera inteligible y, sobre todo, que la moraleja sea interesante.
+Una fábula construye un mundo imaginario del cual esperamos extraer alguna enseñanza sobre el mundo en el que vivimos. Queremos que la historia sea coherente, que los personajes interactúen de una manera inteligible y, sobre todo, que la moraleja sea interesante.
 
 Pensemos en el mercado de los limones de Akerlof. Lo que encuentro fascinante de ese modelo no es su capacidad para pronosticar el número de automóviles usados que se venderán el próximo año. Es que, a partir de una historia extraordinariamente sencilla, nos permite entender cómo la distribución asimétrica de la información puede conducir al deterioro e incluso a la desaparición de un mercado.
 
 Una vez que uno comprende el mecanismo, empieza a reconocer situaciones en las que este podría operar y a preguntarse qué instituciones podrían mitigar el problema. Eso, para mí, constituye una de las grandes contribuciones de la teoría económica.
 
-Ahora bien, Stan tiene razón en algo importante: podemos escribir infinitas fábulas matemáticamente coherentes que no tengan ninguna relevancia para entender el comportamiento humano. La elegancia matemática no constituye evidencia empírica.
+Stan tiene razón en que podemos escribir infinitas fábulas matemáticamente coherentes que no tengan ninguna relevancia para entender el comportamiento humano. La elegancia matemática no constituye evidencia empírica.
 
-Es aquí donde quizás mi perspectiva difiere un poco de la de Rubinstein. Mi interés como economista experimental consiste precisamente en investigar si los mecanismos que aparecen en nuestras fábulas tienen un correlato en el comportamiento de las personas.
+Mi interés como economista experimental va un poco más allá de lo que propone Rubinstein. Quiero investigar si los mecanismos que aparecen en nuestras fábulas tienen un correlato en el comportamiento de las personas.
 
 Una cosa es demostrar matemáticamente que un resultado se desprende de ciertos supuestos. Otra muy distinta es establecer que los seres humanos generan ese resultado cuando interactúan bajo determinadas condiciones. Y otra, todavía diferente, es establecer la importancia de ese mecanismo para explicar un fenómeno económico concreto.
 
@@ -60,13 +56,9 @@ No veo ninguna contradicción entre concebir los modelos económicos como fábul
 
 En cuestiones metodológicas me siento mucho más cercano a Rubinstein que a Milton Friedman.
 
-La defensa que hace Friedman de la teoría económica en *The Methodology of Positive Economics* (1953) resulta inicialmente bastante elegante. En lugar de enfrascarnos en discusiones interminables sobre el realismo de los supuestos de nuestros modelos, Friedman propone que prestemos atención fundamentalmente a su capacidad predictiva.
+En *The Methodology of Positive Economics* (1953), Friedman propone que evaluemos las teorías económicas fundamentalmente por su capacidad predictiva, en lugar de enfrascarnos en discusiones interminables sobre el realismo de sus supuestos. En parte, comparto su preocupación. Cualquier modelo económico es necesariamente una simplificación de la realidad y sería absurdo exigir que sus supuestos reproduzcan fielmente todos los aspectos del comportamiento humano.
 
-Hay algo atractivo en esta posición. Después de todo, cualquier modelo económico es necesariamente una simplificación de la realidad. Exigir que sus supuestos reproduzcan fielmente todos los aspectos del comportamiento humano sería absurdo.
-
-Pero la posición de Friedman no me parece epistemológicamente tan cómoda como a veces damos por sentado los economistas.
-
-Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como advirtió Lucas (1976), la diferencia suele aparecer solo cuando cambia la política.
+Una teoría puede, sin embargo, predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como advirtió Lucas (1976), la diferencia suele aparecer solo cuando cambia la política.
 
 Mi problema es con una lectura instrumentalista del ensayo de Friedman, bastante extendida entre economistas: si un modelo predice bien, no importa si su explicación es correcta.
 
@@ -76,9 +68,7 @@ Para muchos propósitos prácticos, quedarse con lo que predice bien es perfecta
 
 El propio Friedman no era ese tipo de economista. Buena parte de su obra, de la hipótesis del ingreso permanente a la tasa natural de desempleo, consiste precisamente en explicar mecanismos.
 
-Esta preocupación tampoco es particularmente novedosa. Daniel Hausman, entre otros filósofos de la economía, ha cuestionado la metodología de Friedman y defendido la necesidad de examinar los componentes de las teorías económicas, en lugar de limitarnos a evaluar sus implicaciones observables.
-
-Curiosamente, el desarrollo de la inteligencia artificial nos proporciona una manera bastante sencilla de ilustrar el problema.
+Daniel Hausman, entre otros filósofos de la economía, ha cuestionado la metodología de Friedman y defendido la necesidad de examinar los componentes de las teorías económicas, en lugar de limitarnos a evaluar sus implicaciones observables.
 
 Imaginemos que entrenamos una red neuronal con enormes cantidades de información económica y que esta termina produciendo mejores pronósticos de inflación, desempleo y crecimiento que nuestros modelos macroeconómicos. Supongamos, además, que su desempeño fuera de muestra es sistemáticamente superior al de los economistas profesionales.
 
@@ -90,9 +80,7 @@ A mí me interesa saber por qué se produce la inflación, no solamente cuánto 
 
 ## Una pequeña provocación a la economía del comportamiento
 
-Me resulta particularmente interesante discutir estas cuestiones con un economista del comportamiento que, además, disfruta cuestionando la macroeconomía contemporánea.
-
-Buena parte del atractivo intelectual de la economía del comportamiento consiste en que nos invita a mirar dentro de nuestros modelos. Nos invita a preguntarnos si los mecanismos de decisión que atribuimos a los agentes económicos tienen algún sustento psicológico.
+Me sorprende un poco tener este desacuerdo con Stan, precisamente porque es economista del comportamiento. Buena parte de lo que ha hecho la economía del comportamiento ha sido cuestionar los mecanismos de decisión que los economistas atribuimos a los individuos e investigar si tienen algún sustento psicológico.
 
 ¿Por qué debería importarnos, por ejemplo, si los individuos realmente descuentan el futuro de manera exponencial? Desde una interpretación estrictamente instrumentalista, lo relevante sería si las predicciones que obtenemos utilizando ese supuesto son suficientemente buenas.
 
@@ -120,11 +108,9 @@ Eventualmente tendrá que incorporar la resistencia del aire si quiere explicar 
 
 No veo por qué en economía deberíamos renunciar a esa manera de adquirir conocimiento.
 
-Por supuesto, las personas no son cuerpos inertes y los mecanismos sociales pueden interactuar de maneras que dificultan su estudio por separado. Tampoco podemos dar por sentado que un mecanismo que identificamos en el laboratorio tendrá la misma importancia fuera de él. Establecer esa importancia constituye otro problema de investigación.
+Las personas no son cuerpos inertes y los mecanismos sociales pueden interactuar de maneras que dificultan su estudio por separado. Tampoco podemos dar por sentado que un mecanismo que identificamos en el laboratorio tendrá la misma importancia fuera de él. Establecer esa importancia constituye otro problema de investigación.
 
-Pero son dificultades que debemos enfrentar.
-
-Mi manera de entender la investigación económica es relativamente sencilla. Construimos modelos para identificar mecanismos potenciales. Diseñamos experimentos para estudiar si esos mecanismos operan en el comportamiento humano. Acudimos a la investigación aplicada para entender su relevancia en distintos contextos. Y frecuentemente regresamos a nuestros modelos porque lo que encontramos en los datos nos obliga a repensar nuestras explicaciones.
+Construimos modelos para identificar mecanismos potenciales. Diseñamos experimentos para estudiar si esos mecanismos operan en el comportamiento humano. Acudimos a la investigación aplicada para entender su relevancia en distintos contextos. Y frecuentemente regresamos a nuestros modelos porque lo que encontramos en los datos nos obliga a repensar nuestras explicaciones.
 
 Para mí, el conocimiento científico aspira a entender el porqué de las cosas. Y para eso toca aislar, hacer supuestos, abstraer y someter los mecanismos a pruebas empíricas. Precisamente porque la realidad es compleja necesitamos abstraer.
 
