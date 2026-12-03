@@ -66,7 +66,7 @@ Hay algo atractivo en esta posición. Después de todo, cualquier modelo económ
 
 Pero la posición de Friedman no me parece epistemológicamente tan cómoda como a veces damos por sentado los economistas.
 
-Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como veremos con la crítica de Lucas, la diferencia suele aparecer solo cuando cambia la política.
+Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como advirtió Lucas (1976), la diferencia suele aparecer solo cuando cambia la política.
 
 Mi problema no es con Friedman, sino con una lectura instrumentalista de su ensayo, bastante extendida entre economistas: si un modelo predice bien, no importa si su explicación es correcta.
 
@@ -74,7 +74,7 @@ El verdadero problema es que una mala explicación puede predecir una regularida
 
 Para muchos propósitos prácticos, quedarse con lo que predice bien es perfectamente razonable. Lo que no tengo tan claro es que deba satisfacernos como científicos.
 
-El propio Friedman no era ese tipo de economista. Buena parte de su obra, de la hipótesis del ingreso permanente a la tasa natural de desempleo, consiste precisamente en explicar mecanismos y, como veremos con la curva de Phillips, se anticipó a la crítica de Lucas.
+El propio Friedman no era ese tipo de economista. Buena parte de su obra, de la hipótesis del ingreso permanente a la tasa natural de desempleo, consiste precisamente en explicar mecanismos.
 
 Esta preocupación tampoco es particularmente novedosa. Daniel Hausman, entre otros filósofos de la economía, ha cuestionado la metodología de Friedman y defendido la necesidad de examinar los componentes de las teorías económicas, en lugar de limitarnos a evaluar sus implicaciones observables.
 
@@ -89,22 +89,6 @@ Tendríamos, sin duda, mejores herramientas para anticipar lo que ocurre en la e
 A mí me interesa saber por qué se produce la inflación, no solamente cuánto será la inflación del próximo mes. Me interesa entender por qué determinadas instituciones funcionan y otras no, por qué cambia el comportamiento de los individuos y qué mecanismos explican las consecuencias, muchas veces inesperadas, de una intervención gubernamental.
 
 No estoy diciendo que identificar regularidades estadísticas carezca de valor científico. Estoy diciendo que hay una diferencia entre descubrir una regularidad y comprender por qué existe.
-
-## Friedman y la curva de Phillips
-
-Paradójicamente, uno de los mejores ejemplos que encuentro para ilustrar mi argumento proviene del propio Friedman: su crítica a la interpretación de la curva de Phillips.
-
-Existía una regularidad empírica que parecía sugerir la posibilidad de explotar una relación inversa entre inflación y desempleo. Si esta regularidad funcionaba razonablemente bien, ¿por qué cuestionarla?
-
-Lo interesante de la contribución de Friedman, a la que Edmund Phelps llegó de forma independiente, fue precisamente que se preguntó por el mecanismo que podía generar esa relación. Al incorporar las expectativas inflacionarias de los agentes económicos, mostró por qué una regularidad observada en los datos no tenía que mantenerse cuando cambiaba la política monetaria.
-
-Entender el mecanismo le permitió formular nuevas predicciones, pero también le permitió comprender por qué una relación que había funcionado hasta entonces podía dejar de hacerlo.
-
-Me parece que hay una enseñanza importante en este episodio. Aunque la contribución es compatible con la metodología que Friedman defendía, su valor intelectual no se reduce a su capacidad predictiva.
-
-De hecho, la crítica de Friedman es una versión de lo que después se conocería como la crítica de Lucas (1976): utilizar regularidades estadísticas para orientar la política pública es problemático porque nuestras intervenciones pueden modificar los mecanismos que generan esas mismas regularidades.
-
-Uno necesita saber algo más que lo que dicen los datos para entender cuándo tiene sentido extrapolarlos.
 
 ## Una pequeña provocación a la economía del comportamiento
 
@@ -160,11 +144,9 @@ Y sospecho que Stan también.
 
 - Bernheim, B. D., & Rangel, A. (2009). Beyond revealed preference: Choice-theoretic foundations for behavioral welfare economics. *Quarterly Journal of Economics*, 124(1), 51–104.
 - Friedman, M. (1953). The methodology of positive economics. *Essays in Positive Economics*. University of Chicago Press.
-- Friedman, M. (1968). The role of monetary policy. *American Economic Review*, 58(1), 1–17.
 - Hausman, D. M. (1992). *The Inexact and Separate Science of Economics*. Cambridge University Press.
 - Knetsch, J. L. (2021). WTP or WTA: A means of determining the appropriate welfare measure of positive and negative changes when preferences are reference dependent. *Environmental and Resource Economics*, 78(4), 615–633.
 - Lucas, R. E. (1976). Econometric policy evaluation: A critique. *Carnegie-Rochester Conference Series on Public Policy*, 1, 19–46.
-- Phelps, E. S. (1967). Phillips curves, expectations of inflation and optimal unemployment over time. *Economica*, 34(135), 254–281.
 - Rubinstein, A. (2006). [Dilemmas of an economic theorist](https://arielrubinstein.tau.ac.il/papers/74.pdf). *Econometrica*, 74(4), 865–883.
 - Rubinstein, A. (2012). *Economic Fables*. Open Book Publishers.
 - Sargent, T. J. (1976). The observational equivalence of natural and unnatural rate theories of macroeconomics. *Journal of Political Economy*, 84(3), 631–640.
