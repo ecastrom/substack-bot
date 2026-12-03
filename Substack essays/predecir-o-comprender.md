@@ -68,7 +68,7 @@ Pero la posición de Friedman no me parece epistemológicamente tan cómoda como
 
 Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como veremos con la crítica de Lucas, la diferencia suele aparecer solo cuando cambia la política.
 
-Mi problema con una interpretación instrumentalista de Friedman es que su defensa de la abstracción puede terminar convirtiéndose en una excusa para trabajar con representaciones de forma reducida de mecanismos que no comprendemos.
+Mi problema no es tanto con Friedman como con una lectura instrumentalista de su ensayo, bastante extendida entre economistas: que la defensa de la abstracción termine convirtiéndose en una excusa para trabajar con representaciones de forma reducida de mecanismos que no comprendemos. El propio Friedman no trabajaba así, como veremos con la curva de Phillips.
 
 En últimas, esa interpretación es una manera bastante sofisticada de decir: no sé por qué funciona, pero funciona, así que lo uso.
 
