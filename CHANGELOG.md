@@ -18,6 +18,7 @@ Human-readable log of work on the Substack essays project.
 8. Approved by Edgar, web and repo (no new email): "Mi problema con Friedman" paragraph now aims at a widespread instrumentalist reading of his essay, not at Friedman, and notes that Friedman himself did not work in reduced form (pointing to the Phillips curve section).
 9. Approved by Edgar, web and repo (no new email): section retitled "Mi problema con el instrumentalismo" and rewritten around his point (a bad explanation can predict a regularity yet mislead: dead ends when building on it, and misapplication where the regularity no longer holds); the "no sé por qué funciona" quip removed; Friedman credited as not that kind of economist. "Cuando Friedman fue menos friedmaniano" retitled "Friedman y la curva de Phillips".
 10. At Edgar's request ("I am not a macro person"), web and repo (no new email): Phillips curve section removed entirely (heading + 7 paragraphs, including the Lucas-critique paragraph); pointer to it removed from the Friedman paragraph; Sargent paragraph now cites "Como advirtió Lucas (1976)"; Friedman (1968) and Phelps (1967) removed from the readings. Essay now has 5 sections.
+11. Search-engine description (written by me on 2026-12-02) no longer mentions the Phillips curve: "Una teoría puede predecir bien por razones equivocadas. Sobre fábulas, instrumentalismo y por qué los economistas experimentales vamos al laboratorio." Checked on the public page.
 
 ## Session 8 — 2026-11-22
 
