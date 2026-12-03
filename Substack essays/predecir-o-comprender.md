@@ -68,7 +68,7 @@ Pero la posición de Friedman no me parece epistemológicamente tan cómoda como
 
 Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como advirtió Lucas (1976), la diferencia suele aparecer solo cuando cambia la política.
 
-Mi problema no es con Friedman, sino con una lectura instrumentalista de su ensayo, bastante extendida entre economistas: si un modelo predice bien, no importa si su explicación es correcta.
+Mi problema es con una lectura instrumentalista del ensayo de Friedman, bastante extendida entre economistas: si un modelo predice bien, no importa si su explicación es correcta.
 
 El verdadero problema es que una mala explicación puede predecir una regularidad empírica y, al mismo tiempo, confundirnos. Cuando queremos construir sobre ella, nos lleva por un camino sin salida. Y, peor aún, puede llevarnos a aplicarla en contextos donde la regularidad ya no se cumple.
 
@@ -102,7 +102,7 @@ Quieren entender cómo toman decisiones las personas. No les satisface necesaria
 
 Pero para investigar estos procesos también necesitamos construir abstracciones. La aversión a las pérdidas, el descuento hiperbólico y las preferencias sociales son representaciones extraordinariamente simplificadas de fenómenos psicológicos complejos.
 
-La economía del comportamiento no nos ha liberado de la necesidad de construir fábulas. Nos ha proporcionado nuevas fábulas y, en algunos casos, mejores razones empíricas para escribirlas.
+La economía del comportamiento también construye fábulas: unas nuevas y, en algunos casos, con mejores razones empíricas para escribirlas.
 
 Lo que debemos evitar es enamorarnos de ellas de la misma manera en que se acusa a otros economistas de haberse enamorado de las suyas.
 
@@ -122,13 +122,11 @@ No veo por qué en economía deberíamos renunciar a esa manera de adquirir cono
 
 Por supuesto, las personas no son cuerpos inertes y los mecanismos sociales pueden interactuar de maneras que dificultan su estudio por separado. Tampoco podemos dar por sentado que un mecanismo que identificamos en el laboratorio tendrá la misma importancia fuera de él. Establecer esa importancia constituye otro problema de investigación.
 
-Pero son dificultades que debemos enfrentar, no razones para abandonar el esfuerzo de aislar mecanismos.
+Pero son dificultades que debemos enfrentar.
 
 Mi manera de entender la investigación económica es relativamente sencilla. Construimos modelos para identificar mecanismos potenciales. Diseñamos experimentos para estudiar si esos mecanismos operan en el comportamiento humano. Acudimos a la investigación aplicada para entender su relevancia en distintos contextos. Y frecuentemente regresamos a nuestros modelos porque lo que encontramos en los datos nos obliga a repensar nuestras explicaciones.
 
-No hay un orden obligatorio en este proceso. Lo importante es que cada ejercicio contribuya a nuestra comprensión del fenómeno.
-
-Para mí, el conocimiento científico aspira a entender el porqué de las cosas. Y para eso toca aislar, hacer supuestos, abstraer y someter los mecanismos a pruebas empíricas. La complejidad de la realidad no es un argumento en contra de la abstracción; es precisamente lo que la hace necesaria.
+Para mí, el conocimiento científico aspira a entender el porqué de las cosas. Y para eso toca aislar, hacer supuestos, abstraer y someter los mecanismos a pruebas empíricas. Precisamente porque la realidad es compleja necesitamos abstraer.
 
 No creo que mi desacuerdo con Stan tenga que ver con la importancia que cada uno de nosotros le concede a la evidencia empírica. Sospecho que tiene más que ver con lo que esperamos aprender de ella.
 

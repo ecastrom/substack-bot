@@ -20,6 +20,7 @@ Human-readable log of work on the Substack essays project.
 10. At Edgar's request ("I am not a macro person"), web and repo (no new email): Phillips curve section removed entirely (heading + 7 paragraphs, including the Lucas-critique paragraph); pointer to it removed from the Friedman paragraph; Sargent paragraph now cites "Como advirtió Lucas (1976)"; Friedman (1968) and Phelps (1967) removed from the readings. Essay now has 5 sections.
 11. Search-engine description (written by me on 2026-12-02) no longer mentions the Phillips curve: "Una teoría puede predecir bien por razones equivocadas. Sobre fábulas, instrumentalismo y por qué los economistas experimentales vamos al laboratorio." Checked on the public page.
 12. At Edgar's request, web and repo: deleted the paragraph "No estoy diciendo que… Estoy diciendo que…" (AI cliché). Checked on the public page.
+13. Approved by Edgar, web and repo: five more "not X but Y" / filler sentences rewritten or removed (Friedman reading; complexity and abstraction; "dificultades que debemos enfrentar"; behavioral economics and fables; "No hay un orden obligatorio…" deleted). Checked on the public page.
 
 ## Session 8 — 2026-11-22
 
