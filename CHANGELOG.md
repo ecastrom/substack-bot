@@ -4,6 +4,73 @@ Human-readable log of work on the Substack essays project.
 
 ---
 
+## Session 10 — 2026-12-02
+
+### Essay: "¿Predecir o comprender? Sobre el propósito de la ciencia económica"
+
+1. Saved Edgar's essay as `Substack essays/predecir-o-comprender.md`, text unchanged; Knetsch (2021) reference completed with issue and pages (78(4), 615–633), checked in Crossref.
+2. Created the Substack draft: https://edgarcastrom.substack.com/publish/post/227614575. Text checked block by block against the file (86 blocks identical). Subtitle (Edgar's closing line) and SEO title/description filled in. Not published; no header photo yet.
+3. **Published at Edgar's request** (everyone; email and web): https://edgarcastrom.substack.com/p/predecir-o-comprender-sobre-el-proposito (post id 227614575). Two subscribe buttons added by Substack's publish dialog. No header photo.
+4. Attribution fixes approved by Edgar, applied to the web version and the repo file (no new email): the Phillips-curve paragraph now says Friedman's critique is a version of what became the Lucas critique (1976); Phelps credited as reaching the same result independently, with Phelps (1967) added to the readings (checked in Crossref, DOI 10.2307/2552025); the falling-bodies analogy now credited to Friedman's 1953 essay.
+5. Approved by Edgar, applied to the web version and the repo file (no new email): in "Mi problema con Friedman", the two-models-same-predictions point is now credited to Sargent (1976) on observational equivalence, with a closing sentence pointing to the Lucas critique; Sargent (1976) added to the readings (Crossref, DOI 10.1086/260465).
+
+## Session 8 — 2026-11-22
+
+### Essay: "Why Do Economics Experiments Need Incentives?" (file: `Substack essays/why-do-economics-experiments-need-incentives.md`)
+
+1. New English essay for experimental economists, from Edgar's thesis: a non-incentivized experiment is one where choices cannot change payoffs, which is different from an unpaid one; a flat-payoff design still has a treatment, but with the force of a breath aimed at a candle standing in the wind (his image, after he corrected a stronger first wording).
+2. First draft written to the style guide: ~1,630 words, 5 headers, 16 footnotes with DOIs, no reference list. Frame: Vernon Smith's induced value theory. Cases: Harrison's flat-maximum critique, Smith and Walker on decision cost, Holt and Laury's real versus hypothetical stakes. Opposing view given its own section: Gneezy (2026), Camerer and Hogarth, Enke et al., Hackethal et al., Brañas-Garza et al., Falk et al.
+3. Every reference checked for authors, year, journal, pages and DOI. Eight findings were read in the source abstracts; seven others were confirmed only through secondary sources (listed in `SESSION_NOTES.md`) and need a look at the PDFs before publishing.
+4. Not published, not committed.
+5. Edgar confirmed the Monopoly opening.
+6. Added, at Edgar's request, a section on why flat-payoff experiments fail Popper's standard ("A test that cannot fail"): the assumption that participants cared is testable when there is a slope and is invoked only after the fact when there is none, so both outcomes can be explained and nothing is forbidden. Two new footnotes (Popper; Smith 2002). Essay now ~1,920 words, 6 headers, 18 footnotes. The Popper section numbers and the content of Smith 2002 still need checking against the texts.
+
+7. Metaphor corrected by Edgar: the treatment is a breath with the force that puts out a candle, blown against the wind; it cannot beat the wind. (My first version wrongly put a candle in the wind.)
+8. Edgar decided the essay stays general: nothing about the coworker whose flat-payoff framing design started the discussion.
+9. Draft 2: reframed, on Edgar's instruction, around the question "Why do economics experiments need incentives?", which is now the title; the wind image is the subtitle. The answer is given in three parts (control, effort, a test that can fail), then what happens without incentives, the best case against the rule, and the close. File renamed to `why-do-economics-experiments-need-incentives.md`.
+10. Added recent literature at Edgar's request, each read in its abstract: Fehr, Senn, Epper and Henkel (2026, *Experimental Economics*); Brañas-Garza, Espín and Jorrat (2026, *International Journal of Game Theory*); Ahles, Palma and Drichoutis (2024, *AJAE*). Essay now ~2,150 words, 6 headers, 21 footnotes.
+
+11. Added, on Edgar's instruction, a section on the lab-versus-field source of the disagreement ("What randomization cannot do"), built on Laura Paler's resource-curse field experiment in Indonesia (*APSR* 107(4), 2013; the year is 2013, not 2020). Read in the paper itself: the tax treatment raised stated willingness to monitor the budget by 5 points (p = 0.003) and left turnout in a costly postcard campaign unchanged; 99 % of each group said they planned to vote. The footnote notes that the paper does not test one measure against the other and that the postcard did respond in one subgroup. Essay now ~2,480 words, 7 headers, 22 footnotes.
+
+12. Added Edgar's point on the purpose of a laboratory experiment (it isolates the mechanisms we believe operate in reality and leaves the rest out on purpose), reworded to avoid a sentence shape the style guide bans; he kept the rewording.
+13. Removed the Harrison (1989) flat-maximum argument and its footnote at Edgar's request. Essay now ~2,410 words, 7 headers, 21 footnotes.
+
+14. Removed my "slope" vocabulary from the whole essay after Edgar rejected it; the argument is now stated in his terms (incentives, non-incentivized, choices that change payoffs). Three headers renamed. No claim was added or removed.
+
+15. Draft 3. Edgar said the essay's position no longer read and that I had changed his argument. Rebuilt around his position, stated flatly in the opening: a non-incentivized design cannot test a hypothesis about what people choose, and random assignment does not rescue it. Built in his three corrections: imaginary payments are still payments, so the real-versus-hypothetical literature is about currency and not about truly non-incentivized designs; incentives mattering little for belief elicitation is a different claim from incentives not mattering for choice; truly non-incentivized designs are rare in economics, hence Paler's political science paper as the case. Removed my hedging paragraph in the opening, the separate section for the opposing view, the paragraph that undercut Monopoly money, and the list of modest requests in the close. Essay now ~2,150 words, 6 headers, 19 footnotes.
+
+16. Edgar did not like my drafts and supplied his own version of the essay, "Why Do We Need Incentives in Economic Experiments?", asking for light improvement and few citations. Saved it as `Substack essays/why-do-we-need-incentives-in-economic-experiments.md` with small additions only: Smith's own caveat about non-monetary rewards, three sentences on hypothetical stakes, one sentence with the candle image, in-text use of the two references that were listed but never cited, Paler's actual figures (read from the paper), Popper added to the references, and DOIs on all five references. His structure, examples and conclusion are untouched.
+
+17. On Edgar's instruction, added a few caveats to his version, keeping three terms apart that I had been mixing: compensated (paid for taking part), incentivized (choices change an outcome the participant cares about), and choice versus elicitation of beliefs. Caveats: the real-versus-hypothetical literature is about the currency of payoffs; evidence on belief elicitation does not carry over to choice; two qualifications on Paler's result; incentives do not work by their mere presence. Two references added (Fehr et al. 2026; Danz et al. 2022), seven in total. Softened the candle sentence in section 3.
+
+18. Added Popper citations to section 4 at Edgar's request: section 6 of *The Logic of Scientific Discovery* for falsifiability, sections 19-20 for the rule on auxiliary assumptions (with one short paragraph applying it to inattention), and *Conjectures and Refutations* (1963) for severe tests. Section numbers are from memory and need checking. Eight references in total.
+
+19. Section 6 renamed "Why are field experiments different?". Section 4's example changed, at Edgar's request, to the theory that paying taxes makes citizens hold government to account while windfalls do not.
+20. Independent review of section 4 by a separate reviewer; four wording fixes applied with Edgar's approval (a wrong "perfectly compatible" claim, an unstated scope condition, an overclaim about testing inattention, and a misstatement of Popper on meaning). The Popper rule on auxiliary assumptions is now cited to section 20.
+
+21. Section 6: added one paragraph, approved by Edgar, stating that Paler's two measures give opposite verdicts on the taxes theory (the free answer supports it; the costly postcard, the more severe test, does not). The existing caveat on the no-information group follows it.
+
+22. Section 6: added Edgar's point that Paler's design is like a game played with imaginary money in which participants still face real incentives (a real government, taxes they already pay, a coming election), and that those incentives do not carry over to the laboratory. The supporting facts were read in the paper.
+
+23. Corrected item 22, which misread Edgar. Removed the simulated-tax paragraph. Section 6 now makes his actual point: a question asked in the field about a real decision (would people in Monterrey re-elect their mayor) is answered with the real incentives of that decision in mind, while the same question in the laboratory carries none of them, so the researcher must build the environment. No politician is named.
+
+24. At Edgar's request ("post it on my substack"), created the Substack draft from the repo file: https://edgarcastrom.substack.com/publish/post/226096132. Text verified identical to the file. Not yet published: waiting on the header photo.
+
+25. **Published on Substack at Edgar's request** (everyone; email and web): https://edgarcastrom.substack.com/p/why-do-we-need-incentives-in-economic (post id 226096132, 2026-11-22 20:30 UTC). Header photo from Substack's stock library ("Playing Monopoly board game", Maria Lin Kim, Unsplash), chosen by Edgar over a product photo he had found, which could not be used for copyright reasons. Two subscribe buttons added by Substack's publish dialog. No subtitle.
+
+### Current state at session end
+
+- Published web text = repo file `Substack essays/why-do-we-need-incentives-in-economic-experiments.md`, plus the header photo and two subscribe buttons, which exist only on Substack.
+- The repo changes of this session (new essay file, notes, changelog) are not committed.
+
+## TO RESUME WORK (Session 9)
+
+1. Check against the originals, and correct the web version if needed: the Smith 1976 quotation; Popper's section 6 and where "severe test" appears; the one-line description of Levitt and List (2007).
+2. Commit the session's files if Edgar wants.
+3. Posting route that worked again: Chrome signed in to Substack; create the draft through the editor's draft endpoint with a ProseMirror body (level-4 headings, link and em marks), check the text block by block, add the photo from the editor's image menu (Stock photos), then Continue and "Send to everyone now" (the subscribe-button prompt returns to the editor once; press Continue again).
+
+---
+
 ## Session 7 — 2026-11-14
 
 ### Essay: "Los mercados que nos negamos a tener" — PUBLISHED
