@@ -88,8 +88,6 @@ Tendríamos, sin duda, mejores herramientas para anticipar lo que ocurre en la e
 
 A mí me interesa saber por qué se produce la inflación, no solamente cuánto será la inflación del próximo mes. Me interesa entender por qué determinadas instituciones funcionan y otras no, por qué cambia el comportamiento de los individuos y qué mecanismos explican las consecuencias, muchas veces inesperadas, de una intervención gubernamental.
 
-No estoy diciendo que identificar regularidades estadísticas carezca de valor científico. Estoy diciendo que hay una diferencia entre descubrir una regularidad y comprender por qué existe.
-
 ## Una pequeña provocación a la economía del comportamiento
 
 Me resulta particularmente interesante discutir estas cuestiones con un economista del comportamiento que, además, disfruta cuestionando la macroeconomía contemporánea.
