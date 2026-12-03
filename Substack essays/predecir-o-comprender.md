@@ -56,7 +56,7 @@ Una cosa es demostrar matemáticamente que un resultado se desprende de ciertos 
 
 No veo ninguna contradicción entre concebir los modelos económicos como fábulas y exigir rigor empírico en la investigación económica.
 
-## Mi problema con Milton Friedman
+## Mi problema con el instrumentalismo
 
 En cuestiones metodológicas me siento mucho más cercano a Rubinstein que a Milton Friedman.
 
@@ -68,11 +68,13 @@ Pero la posición de Friedman no me parece epistemológicamente tan cómoda como
 
 Una teoría puede predecir correctamente un fenómeno por razones equivocadas. Podemos incluso tener dos modelos que postulen mecanismos completamente diferentes y produzcan exactamente las mismas predicciones: Thomas Sargent (1976) mostró que esto ocurre con las teorías macroeconómicas con y sin tasa natural de desempleo. ¿Cuál de los dos nos permite comprender mejor el fenómeno? La capacidad predictiva, por sí sola, no nos permite responder esa pregunta. Como veremos con la crítica de Lucas, la diferencia suele aparecer solo cuando cambia la política.
 
-Mi problema no es tanto con Friedman como con una lectura instrumentalista de su ensayo, bastante extendida entre economistas: que la defensa de la abstracción termine convirtiéndose en una excusa para trabajar con representaciones de forma reducida de mecanismos que no comprendemos. El propio Friedman no trabajaba así, como veremos con la curva de Phillips.
+Mi problema no es con Friedman, sino con una lectura instrumentalista de su ensayo, bastante extendida entre economistas: si un modelo predice bien, no importa si su explicación es correcta.
 
-En últimas, esa interpretación es una manera bastante sofisticada de decir: no sé por qué funciona, pero funciona, así que lo uso.
+El verdadero problema es que una mala explicación puede predecir una regularidad empírica y, al mismo tiempo, confundirnos. Cuando queremos construir sobre ella, nos lleva por un camino sin salida. Y, peor aún, puede llevarnos a aplicarla en contextos donde la regularidad ya no se cumple.
 
-Para muchos propósitos prácticos, esto es perfectamente razonable. Lo que no tengo tan claro es que deba satisfacernos como científicos.
+Para muchos propósitos prácticos, quedarse con lo que predice bien es perfectamente razonable. Lo que no tengo tan claro es que deba satisfacernos como científicos.
+
+El propio Friedman no era ese tipo de economista. Buena parte de su obra, de la hipótesis del ingreso permanente a la tasa natural de desempleo, consiste precisamente en explicar mecanismos y, como veremos con la curva de Phillips, se anticipó a la crítica de Lucas.
 
 Esta preocupación tampoco es particularmente novedosa. Daniel Hausman, entre otros filósofos de la economía, ha cuestionado la metodología de Friedman y defendido la necesidad de examinar los componentes de las teorías económicas, en lugar de limitarnos a evaluar sus implicaciones observables.
 
@@ -88,7 +90,7 @@ A mí me interesa saber por qué se produce la inflación, no solamente cuánto 
 
 No estoy diciendo que identificar regularidades estadísticas carezca de valor científico. Estoy diciendo que hay una diferencia entre descubrir una regularidad y comprender por qué existe.
 
-## Cuando Friedman fue menos friedmaniano
+## Friedman y la curva de Phillips
 
 Paradójicamente, uno de los mejores ejemplos que encuentro para ilustrar mi argumento proviene del propio Friedman: su crítica a la interpretación de la curva de Phillips.
 
