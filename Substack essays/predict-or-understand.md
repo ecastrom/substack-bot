@@ -1,12 +1,12 @@
 # Predict or Understand? On the Purpose of Economics
 
-**If a machine could tell me tomorrow what will happen in the economy, I would still want to know why.**
+**If tomorrow a machine can tell me what will happen in the economy, I will still want to know why.**
 
 I am fortunate to have Stan Maldonado as a colleague, coauthor and friend. He has also become my regular intellectual sparring partner.
 
-Some time ago I devoted a post on this Substack to him, [My Favorite Coworker Complains a Lot](https://edgarcastrom.substack.com/p/my-favorite-coworker-complains-a), about the value of having a colleague willing to question things, point out problems and challenge our ideas. One of the things I enjoy most about working with Stan is the freedom we have to disagree, even vehemently, without it affecting our friendship.
+Some time ago I devoted a post on this Substack to him, [My Favorite Coworker Complains a Lot](https://edgarcastrom.substack.com/p/my-favorite-coworker-complains-a), in which I reflected on the value of having a colleague willing to question things, point out problems and challenge our ideas. One of the things I enjoy most about working with Stan is the freedom we have to disagree, even vehemently, without it affecting our friendship.
 
-We do not always reach an agreement, but I almost always end up thinking about something I had not considered before.
+We do not always end up agreeing, but I almost always end up thinking about something I had not considered before.
 
 Stan, who has recently been throwing punches at [macroeconomics](https://substack.com/@smaldonadoz/note/p-225867545), has now decided to [throw a few at me](https://substack.com/@smaldonadoz/note/p-226111168). Since I particularly enjoy these exchanges, it seems only fair to return a few.
 
@@ -16,11 +16,11 @@ Our latest discussion began with the endowment effect and its implications for w
 
 The original discussion was about the difficulties the endowment effect creates for conventional welfare analysis. If the value a person places on a good depends on whether she owns it, which valuation should we use to compute the gains from trade? More generally, if preferences depend on the initial allocation of resources, against which preferences should we evaluate a public policy?
 
-Stan's concern is legitimate and has given rise to a large literature in behavioral economics (for example, Bernheim and Rangel, 2009). Still, I think it is important to distinguish between recognizing the limitations of our tools for welfare analysis and giving them up. Jack Knetsch himself, one of the pioneers of research on the endowment effect, has devoted much of his work to discussing which monetary welfare measures are appropriate when preferences are reference dependent.
+Stan's concern is legitimate and has given rise to a large literature in behavioral economics (for example, Bernheim and Rangel, 2009). Still, I think it is important to distinguish between recognizing the limitations of our tools for welfare analysis and giving them up. Jack Knetsch himself, one of the pioneers of research on the endowment effect, has devoted much of his work to discussing which monetary welfare measures are appropriate in the presence of reference-dependent preferences.
 
 At some point in our discussion I mentioned that, as experimental economists, we can induce valuations in the lab, as Vernon Smith (1976) proposed. We can build a market in which we know the potential monetary gains from trade and study how different institutions affect the agents' ability to realize them.
 
-This led to an objection I find much more interesting than our original discussion about welfare. What merit does an economic theory have if we need to build, artificially, the conditions under which we expect it to work? Shouldn't we develop theories able to explain reality, instead of building realities in which our theories work?
+This led to an objection I find much more interesting than our original discussion about welfare. What merit does an economic theory have if we need to artificially construct the conditions under which we expect it to work? Should we not develop theories able to explain reality, instead of building realities in which our theories work?
 
 I think Stan and I disagree about what it means to induce valuations in the lab. When an experimental economist induces valuations, she is not inducing rationality. I can induce a demand curve and a supply curve, but I cannot induce the equilibrium price. I can set the payoffs of a prisoner's dilemma, but I cannot induce defection. If I could, there would be little point in running the experiment.
 
@@ -56,33 +56,33 @@ I see no contradiction between thinking of economic models as fables and demandi
 
 On questions of method I feel much closer to Rubinstein than to Milton Friedman.
 
-In *The Methodology of Positive Economics* (1953), Friedman proposes that we judge economic theories mainly by their predictive power, instead of getting caught up in endless discussions about the realism of their assumptions. In part, I share his concern. Any economic model is necessarily a simplification of reality, and it would be absurd to demand that its assumptions faithfully reproduce every aspect of human behavior.
+In *The Methodology of Positive Economics* (1953), Friedman proposes that we judge economic theories primarily by their predictive power, instead of getting caught up in endless discussions about the realism of their assumptions. In part, I share his concern. Any economic model is necessarily a simplification of reality, and it would be absurd to demand that its assumptions faithfully reproduce every aspect of human behavior.
 
-A theory can, however, predict a phenomenon correctly for the wrong reasons. We can even have two models that posit completely different mechanisms and produce exactly the same predictions: Thomas Sargent (1976) showed that this happens with macroeconomic theories with and without a natural rate of unemployment. Which of the two gives us a better understanding of the phenomenon? Predictive power alone cannot answer that question. As Lucas (1976) warned, the difference often appears only when policy changes.
+A theory can, however, predict a phenomenon correctly for the wrong reasons. We can even have two models that posit completely different mechanisms and produce exactly the same predictions: Thomas Sargent (1976) showed that this happens with macroeconomic theories with and without a natural rate of unemployment. Which of the two gives us a better understanding of the phenomenon? Predictive power alone cannot answer that question. As Lucas (1976) warned, the difference usually appears only when policy changes.
 
-My problem is with an instrumentalist reading of Friedman's essay, quite widespread among economists: if a model predicts well, it does not matter whether its explanation is correct.
+My problem is with an instrumentalist reading of Friedman's essay, one that is quite widespread among economists: if a model predicts well, it does not matter whether its explanation is correct.
 
-The real problem is that a bad explanation can predict an empirical regularity and, at the same time, confuse us. When we try to build on it, it leads us down a dead end. Worse, it can lead us to apply it in settings where the regularity no longer holds.
+The real problem is that a bad explanation can predict an empirical regularity and, at the same time, confuse us. When we try to build on it, it leads us into a dead end. Worse, it can lead us to apply it in settings where the regularity no longer holds.
 
-For many practical purposes, settling for what predicts well is perfectly reasonable. What I am less sure about is whether it should satisfy us as scientists.
+For many practical purposes, sticking with what predicts well is perfectly reasonable. What I am less sure about is whether it should satisfy us as scientists.
 
 Friedman himself was not that kind of economist. Much of his work, from the permanent income hypothesis to the natural rate of unemployment, is precisely about explaining mechanisms.
 
 Daniel Hausman, among other philosophers of economics, has questioned Friedman's methodology and argued that we need to examine the components of economic theories instead of only evaluating their observable implications.
 
-Imagine that we train a neural network on enormous amounts of economic data and that it ends up producing better forecasts of inflation, unemployment and growth than our macroeconomic models. Suppose, too, that its out-of-sample performance is systematically better than that of professional economists.
+Imagine that we train a neural network on enormous amounts of economic data and that it ends up producing better forecasts of inflation, unemployment and growth than our macroeconomic models. Suppose, further, that its out-of-sample performance is systematically better than that of professional economists.
 
 If the only purpose of economics were to predict, why not replace economists with neural networks? Let us devote our efforts to forecasting and nowcasting, and stop spending so much time building models of how economic agents behave.
 
 We would no doubt have better tools to anticipate what happens in the economy. But we would not necessarily understand the economy any better.
 
-I want to know why inflation happens, not only what next month's inflation will be. I want to understand why some institutions work and others do not, why people's behavior changes, and which mechanisms explain the consequences, often unexpected, of a government intervention.
+I want to know why inflation happens, not only what next month's inflation will be. I want to understand why some institutions work and others do not, why people's behavior changes, and which mechanisms explain the often unexpected consequences of government intervention.
 
 ## A small provocation to behavioral economics
 
 I am a little surprised to have this disagreement with Stan, precisely because he is a behavioral economist. Much of what behavioral economics has done is question the decision mechanisms that we economists attribute to individuals and investigate whether they have any psychological basis.
 
-Why should we care, for example, whether people really discount the future exponentially? From a strictly instrumentalist point of view, what would matter is whether the predictions we get from that assumption are good enough.
+Why should we care, for example, whether people really discount the future exponentially? Under a strictly instrumentalist interpretation, what would matter is whether the predictions we get from that assumption are good enough.
 
 Yet behavioral economists have devoted an enormous amount of effort to investigating precisely those assumptions. And I think they were right to do so.
 
@@ -102,11 +102,11 @@ When I design an experiment, I have to think carefully about which mechanism I w
 
 The exercise forces you to be much more explicit about what you think you understand.
 
-I have always found useful an analogy that, as it happens, Friedman himself uses in his 1953 essay: a physicist who studies falling bodies in the absence of air resistance. No one would think he is trying to shield the theory of gravity from empirical evidence simply because he has decided to remove a force that interferes with the phenomenon he wants to study.
+One analogy I have always found useful, and which, curiously, Friedman himself uses in his 1953 essay, is that of a physicist who studies falling bodies in the absence of air resistance. No one would think he is trying to shield the theory of gravity from empirical evidence simply because he has decided to remove a force that interferes with the phenomenon he wants to study.
 
-Eventually he will have to bring air resistance back in if he wants to explain the fall of a leaf. But understanding gravity and air resistance separately gives him the tools to understand what happens when the two interact.
+Eventually he will have to bring air resistance back in if he wants to explain the fall of a leaf. But understanding gravity and air resistance separately gives him tools to understand what happens when the two interact.
 
-I do not see why in economics we should give up that way of acquiring knowledge.
+I do not see why we should give up that way of acquiring knowledge in economics.
 
 People are not inert bodies, and social mechanisms can interact in ways that make them hard to study separately. Nor can we take for granted that a mechanism we identify in the lab will matter as much outside it. Establishing that importance is a separate research problem.
 
@@ -122,7 +122,7 @@ But I will still want to know why.
 
 And I suspect Stan will too.
 
-## Related readings
+## Further reading
 
 - Bernheim, B. D., & Rangel, A. (2009). Beyond revealed preference: Choice-theoretic foundations for behavioral welfare economics. *Quarterly Journal of Economics*, 124(1), 51–104.
 - Friedman, M. (1953). The methodology of positive economics. *Essays in Positive Economics*. University of Chicago Press.
